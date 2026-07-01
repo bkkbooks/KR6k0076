@@ -1,0 +1,107 @@
+canonical_identifier: bkk:krp/KR6k0076/v1
+canonical_location: https://kanripo.org/bkk/KR6k0076/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 梵網經
+  identifiers:
+    alt_id:
+    - T24n1484
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T24/T24n1484.xml
+    old_id: T24n1484
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 宮
+  label: 宮
+  source_xml_id: wit2
+- short: 明
+  label: 明
+  source_xml_id: wit4
+- short: 元
+  label: 元
+  source_xml_id: wit3
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 磧-CB
+  label: 磧-CB
+  source_xml_id: wit6
+- short: 麗-CB
+  label: 麗-CB
+  source_xml_id: wit5
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0076_000.yaml, hash: 'sha256:bc252c1f97efcb2951af230e48bb439d9028081b6606460fae15b95b43b89aa4'}
+  - {seq: 1, filename: KR6k0076_001.yaml, hash: 'sha256:493d764f6ecb27c109fbad23281978f2fb45e0e9d9cd2718bb1591b7d25ae96e'}
+  - {seq: 2, filename: KR6k0076_002.yaml, hash: 'sha256:94dea0775418420803317721a877ff72c1719e01b6e1a09203dc24cafcf49e89'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6k0076_000.markers.yaml, hash: 'sha256:f97c712882ad8e8f0423fc7a940152f6958ea5df7f1bc11db031ec627b7dd3f3'}
+  - {seq: 1, role: markers, filename: assets/KR6k0076_001.markers.yaml, hash: 'sha256:3d53f62db5f5a17fa1939a7e8d8d49b3ed4f63a8a911e638fa1faa80219ff1e3'}
+  - {seq: 2, role: markers, filename: assets/KR6k0076_002.markers.yaml, hash: 'sha256:f1b65be0bc15b0c7322daebf4bd3b54d98dbac82fb93b6dc5f1765a05cc14582'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6k0076_T_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6k0076_T_000-mulu-2
+    span:
+    - front
+    - 206
+    - 206
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0076_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 7985
+  label: '梵網經盧舍那佛說菩薩心地
+
+    戒品第十卷上'
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0076_T_001-mulu-1
+    span:
+    - body
+    - 7717
+    - 7717
+  label: 菩薩戒序
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0076_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 8229
+  label: '梵網經盧舍那佛說菩薩心地
+
+    戒品第十卷下'
+  type: juan
+  level: 1
+hash: sha256:50564018f5dec59efbb29f83c608db2ec5cba8e1ee4dc39fbe159f67741a99dc
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

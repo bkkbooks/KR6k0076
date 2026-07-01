@@ -1,0 +1,84 @@
+canonical_identifier: bkk:krp/KR6k0076/T/v1
+canonical_location: https://kanripo.org/bkk/KR6k0076/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 梵網經
+  identifiers:
+    krp: KR6k0076
+    cbeta: T24n1484
+    cbeta_old_id: T24n1484
+    authorityid: CA0000970
+    json_key: T1484
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T24/T24n1484.xml
+    old_id: T24n1484
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0076_000-T.yaml, hash: 'sha256:e911586d7df9a52bec0fb19b17b307da62a84921b06b97bac2be1a39cd0e0121'}
+  - {seq: 1, filename: KR6k0076_001-T.yaml, hash: 'sha256:6245db28bf705a7b47de7f6da7bf01c2fe23e562dafea589c7d43298ffb3e89e'}
+  - {seq: 2, filename: KR6k0076_002-T.yaml, hash: 'sha256:11b6d34fcd78e17bea73b4e814538784f4adf0f28111d6f50235e2e685e2b65c'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6k0076_000-T.markers.yaml, hash: 'sha256:f65b629147ab343c250f76165f258fda9f26de390f3043788960c3771b38e026'}
+  - {seq: 1, role: markers, filename: assets/KR6k0076_001-T.markers.yaml, hash: 'sha256:5af0f8b94ca18bd335b318398ecf462c86cf49ec682cfbbadd6296ad1274d680'}
+  - {seq: 2, role: markers, filename: assets/KR6k0076_002-T.markers.yaml, hash: 'sha256:0e27b43b03f13371d97e1efd17cd55cc420af64cb0538cf75f0d86164c5322e5'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6k0076_T_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6k0076_T_000-mulu-2
+    span:
+    - front
+    - 206
+    - 206
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0076_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 7985
+  label: '梵網經盧舍那佛說菩薩心地
+
+    戒品第十卷上'
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0076_T_001-mulu-1
+    span:
+    - body
+    - 7717
+    - 7717
+  label: 菩薩戒序
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0076_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 8229
+  label: '梵網經盧舍那佛說菩薩心地
+
+    戒品第十卷下'
+  type: juan
+  level: 1
+hash: sha256:6888a838a3ef0a6a3475acfc92f4e862ddf9aff9a1846e63b3a00fede530f9c7
