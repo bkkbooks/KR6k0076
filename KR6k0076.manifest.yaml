@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6k0076/v1
 canonical_location: https://kanripo.org/bkk/KR6k0076/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 梵網經
   identifiers:
@@ -39,13 +39,13 @@ editions:
 - short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6k0076_000.yaml, hash: 'sha256:e911586d7df9a52bec0fb19b17b307da62a84921b06b97bac2be1a39cd0e0121'}
-  - {seq: 1, filename: KR6k0076_001.yaml, hash: 'sha256:6245db28bf705a7b47de7f6da7bf01c2fe23e562dafea589c7d43298ffb3e89e'}
-  - {seq: 2, filename: KR6k0076_002.yaml, hash: 'sha256:11b6d34fcd78e17bea73b4e814538784f4adf0f28111d6f50235e2e685e2b65c'}
+  - {seq: 0, filename: KR6k0076_000.yaml, hash: 'sha256:79f8e2434eccb99a4267eb6e7faf76da54bd56ea410d5cf5bef25f9afd20110a'}
+  - {seq: 1, filename: KR6k0076_001.yaml, hash: 'sha256:702574dfb45c37e0d8d0a59e4fbc52845617833bc75be74e994b9c02dacf8a35'}
+  - {seq: 2, filename: KR6k0076_002.yaml, hash: 'sha256:c4bcf95c6e57120c910302deed495e8f6d6b4f1efcc8ce06bc224ed355fc6af9'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6k0076_000.markers.yaml, hash: 'sha256:4592f2eabedf5a1927d7a55f28bad2f5104dc434f1a065c5c98405495b71fc90'}
-  - {seq: 1, role: markers, filename: assets/KR6k0076_001.markers.yaml, hash: 'sha256:161b419061b8cdecad56686637d7ac8ae63b5972967367af8ec2504436123d72'}
-  - {seq: 2, role: markers, filename: assets/KR6k0076_002.markers.yaml, hash: 'sha256:13f1da8e265d06f3b0a52b3b2c91d068bd3fa889736353cb091cd0b0ee962281'}
+  - {seq: 0, role: markers, filename: assets/KR6k0076_000.markers.yaml, hash: 'sha256:b07a749365e6e63086ed11b80eaaa0c4c6b13cba383e6b85b5c19cbafb269610'}
+  - {seq: 1, role: markers, filename: assets/KR6k0076_001.markers.yaml, hash: 'sha256:2b214e8962a41820cc942705210b62a33db72474b2f0def947d1ca579bef7054'}
+  - {seq: 2, role: markers, filename: assets/KR6k0076_002.markers.yaml, hash: 'sha256:a029dbb3f78c26bf1841080e16e82686ac8891cb43ce181ac8cb5eb618b5dd24'}
 table_of_contents:
 - ref:
     seq: 0
@@ -101,4 +101,7 @@ table_of_contents:
     戒品第十卷下'
   type: juan
   level: 1
-hash: sha256:52576723adea99b83ec29c5df3c2288d0f0604c8464f8d2403f9f53b61c21a7a
+hash: sha256:ed622c0b85a3a497903502660370677d7b9e9e4d44add3e8ce3f6def70fa2b10
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
