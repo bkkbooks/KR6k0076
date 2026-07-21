@@ -19,11 +19,11 @@ metadata:
     short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6k0076_000-T.yaml, hash: 'sha256:e911586d7df9a52bec0fb19b17b307da62a84921b06b97bac2be1a39cd0e0121'}
+  - {seq: 0, filename: KR6k0076_000-T.yaml, hash: 'sha256:7b5b2a681d987ab1aabcf527ab71ce96925ff5bf85541bb0c37be0c4182d15ad'}
   - {seq: 1, filename: KR6k0076_001-T.yaml, hash: 'sha256:6245db28bf705a7b47de7f6da7bf01c2fe23e562dafea589c7d43298ffb3e89e'}
   - {seq: 2, filename: KR6k0076_002-T.yaml, hash: 'sha256:11b6d34fcd78e17bea73b4e814538784f4adf0f28111d6f50235e2e685e2b65c'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6k0076_000-T.markers.yaml, hash: 'sha256:f65b629147ab343c250f76165f258fda9f26de390f3043788960c3771b38e026'}
+  - {seq: 0, role: markers, filename: assets/KR6k0076_000-T.markers.yaml, hash: 'sha256:16acca105663bd82194a59ea1fdb09b64932ad46f17db64dec2768f9e94d6f25'}
   - {seq: 1, role: markers, filename: assets/KR6k0076_001-T.markers.yaml, hash: 'sha256:5af0f8b94ca18bd335b318398ecf462c86cf49ec682cfbbadd6296ad1274d680'}
   - {seq: 2, role: markers, filename: assets/KR6k0076_002-T.markers.yaml, hash: 'sha256:0e27b43b03f13371d97e1efd17cd55cc420af64cb0538cf75f0d86164c5322e5'}
 table_of_contents:
@@ -31,7 +31,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6k0076_T_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6k0076_T_000-mulu-2
     span:
-    - front
+    - body
     - 206
     - 206
   label: 序
@@ -81,4 +81,4 @@ table_of_contents:
     戒品第十卷下'
   type: juan
   level: 1
-hash: sha256:6888a838a3ef0a6a3475acfc92f4e862ddf9aff9a1846e63b3a00fede530f9c7
+hash: sha256:f6341d9654b5919b0f79c63e6b75723870b3fa53e2f2c8620561c652ec4ee826
